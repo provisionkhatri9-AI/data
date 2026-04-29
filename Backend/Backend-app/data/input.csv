@@ -1,5 +1,5 @@
 Type,colorName,Base,Litre Per Item,Price,Stock,volume
-Exterior,Weather Coat All Guard XP,P0,1,850,,13
+Exterior,Weather Coat All Guard XP,P0,1,8  50,,13
 Exterior,Weather Coat All Guard XP,W1,1,850,,3
 Exterior,Weather Coat All Guard XP,N1,1,850,5,5
 Exterior,Weather Coat All Guard XP,N2,1,850,5,5
@@ -29,7 +29,7 @@ Exterior,Wallmasta,W1,4,1800,10,40
 Exterior,Wallmasta,N1,4,1800,5,20
 Exterior,Wallmasta,Brown,4,1800,3,12
 Exterior,Wallmasta,Yellow,4,1800,2,8
-Exterior,Weather Coat All Guard XP,P0,10,8500,13,130
+Exterior,Weather Coat All Guard XP,P0,10,8500:,13,130
 Exterior,Weather Coat All Guard XP,W1,10,8500,3,30
 Exterior,Weather Coat All Guard,P0,10,6500,2,20
 Exterior,Weather Coat All Guard,W1,10,6500,,20
@@ -45,7 +45,7 @@ Exterior,Wallmasta,Yellow,10,4500,2,20
 Exterior,Weather Coat All Guard XP,P0,20,17000,13,260
 Exterior,Weather Coat All Guard XP,W1,20,17000,3,60
 Exterior,Weather Coat All Guard,P0,20,13000,2,40
-Exterior,Weather Coat All Guard,W1,20,13000,2,40
+Exterior,Weather Coat  Guard,W1,20,13000,2,40
 Exterior,Weather Coat All Guard,Brown,20,13000,2,40
 Exterior,Weather Coat All Guard,Yellow,20,13000,2,40
 Exterior,Wallmasta,P0,20,9000,10,200
@@ -71,7 +71,7 @@ Interior,Silk Emulsion,W1,1,700,5,5
 Interior,Silk Emulsion,N1,1,700,5,5
 Interior,Silk Emulsion,N2,1,700,3,3
 Interior,Silk Emulsion,P0,4,2800,2,8
-Interior,Silk Emulsion,W1,4,2800,4,16
+Interior,Silk lsion,W1,4,2800,4,16
 Interior,Silk Emulsion,N1,4,2800,4,16
 Interior,Silk Emulsion,N2,4,2800,2,8
 Interior,Silk Emulsion,P0,10,7000,2,20
@@ -80,7 +80,7 @@ Interior,Silk Emulsion,N1,10,7000,2,20
 Interior,Silk Emulsion,N2,10,7000,3,30
 Interior,Silk Emulsion,P0,20,14000,3,60
 Interior,Silk Emulsion,W1,20,14000,2,40
-Interior,Easy Clean,P0,1,635,10,10
+Interior,Easy ,P0,1,635,10,10
 Interior,Easy Clean,W1,1,635,5,5
 Interior,Easy Clean,N1,1,635,3,3
 Interior,Easy Clean,N2,1,635,2,2
@@ -109,6 +109,6 @@ Interior,Bison,N2,10,5500,3,30
 Interior,Bison,P0,20,11000,2,40
 Interior,Bison,W1,20,11000,3,60
 Interior,,,,,,,,,,,,,
-
-
+''''''[]
+,,...
 ,,,,,,
